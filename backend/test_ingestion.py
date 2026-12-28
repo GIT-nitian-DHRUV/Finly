@@ -21,3 +21,5 @@ for i, chunk in enumerate(chunks, start=1):
     print(f"\nChunk {i}:")
     print(chunk)
     print(f"\nChunk {i} embedding:", vector)
+    print(f"\nChunk {i} embedding dimensions:", len(vector))
+
